@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 public class GreetingController {
 
     @GetMapping
-    public String greeting(@RequestParam(defaultValue = "World") String name,
+    public String greeting(@RequestParam(defaultValue = "German") String name,
                            Model model) {
         String message = "Hello %s!".formatted(name);
         model.addAttribute("message", message);
